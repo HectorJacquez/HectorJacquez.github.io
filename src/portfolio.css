@@ -629,6 +629,10 @@ footer .wrap { display: flex; gap: 1.4rem; flex-wrap: wrap; }
 .chart { background: var(--bg-card);
   border-radius: var(--radius); padding: 1.3rem 1.4rem 1.1rem; margin: 1.4rem 0; }
 .chart h2 { font-size: 1.15rem; margin: 0 0 0.25rem; }
+.chart.wrapped { display: flex; gap: 1.6rem; align-items: center; flex-wrap: wrap; }
+.chart.wrapped video { width: min(100%, 250px); aspect-ratio: 9 / 16; border-radius: var(--radius-sm);
+  background: #100b22; flex: 0 0 auto; }
+.chart.wrapped > div { flex: 1 1 16rem; }
 .chart .note { color: var(--ink-dim); font-size: 0.9rem; margin: 0 0 1rem; max-width: 56rem; }
 .chart svg { width: 100%; height: auto; display: block; }
 .chart svg .ax { font: 11px var(--mono); fill: var(--ink-faint); }

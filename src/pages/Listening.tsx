@@ -41,6 +41,19 @@ export function Listening() {
         ))}
       </div>
 
+      <section className="chart wrapped">
+        <video data-testid="wrapped-video" controls playsInline preload="metadata"
+          poster={`${import.meta.env.BASE_URL}media/wrapped-2026-poster.jpg`}>
+          <source src={`${import.meta.env.BASE_URL}media/wrapped-2026-story.mp4`} type="video/mp4" />
+        </video>
+        <div>
+          <h2>My 2026 Wrapped</h2>
+          <p className="note">Leaving Spotify meant no more year-end Wrapped, so I built my own on
+          my music server. It reads the same play history as the charts below. This is a recording
+          of the 2026 story as it plays on my phone, about a minute long. The song is one of mine.</p>
+        </div>
+      </section>
+
       <Chart
         title="Plays by month"
         note="Orange is Spotify, purple is my own server. My desktop players didn't keep a log before 2017, so the early years look quiet. 2018 was my biggest year."

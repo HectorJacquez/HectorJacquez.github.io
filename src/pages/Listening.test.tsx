@@ -12,4 +12,14 @@ describe('Listening page', () => {
     expect(screen.getAllByText(/Aphex Twin/).length).toBeGreaterThan(0)
     expect(document.querySelectorAll('svg').length).toBeGreaterThanOrEqual(4)
   })
+
+  it('shows the Wrapped story video with its own controls, never autoplaying sound', () => {
+    render(<Listening />)
+    expect(screen.getByRole('heading', { name: 'My 2026 Wrapped' })).toBeTruthy()
+    const video = screen.getByTestId('wrapped-video') as HTMLVideoElement
+    expect(video.querySelector('source')?.getAttribute('src')).toMatch(/media\/wrapped-2026-story\.mp4$/)
+    expect(video.getAttribute('poster')).toMatch(/media\/wrapped-2026-poster\.jpg$/)
+    expect(video.hasAttribute('controls')).toBe(true)
+    expect(video.hasAttribute('autoplay')).toBe(false)
+  })
 })
