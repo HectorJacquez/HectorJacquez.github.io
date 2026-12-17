@@ -1,0 +1,8 @@
+{
+  "worktree": {
+    "setup": [
+      "MAIN_ROOT=\"$(dirname \"$(git rev-parse --path-format=absolute --git-common-dir)\")\" && if [ ! -e node_modules ] && [ -d \"$MAIN_ROOT/node_modules\" ]; then ln -s \"$MAIN_ROOT/node_modules\" node_modules; fi",
+      "if [ -f \"$HOME/dev/hedgy-skills/tools/link_skills.sh\" ]; then sh \"$HOME/dev/hedgy-skills/tools/link_skills.sh\" \"$(pwd)\" >/dev/null 2>&1 || true; fi"
+    ]
+  }
+}
